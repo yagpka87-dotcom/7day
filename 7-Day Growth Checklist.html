@@ -1,0 +1,933 @@
+<!doctype html><html><head><meta charset=utf8><meta name=viewport content="width=device-width,initial-scale=1,viewport-fit=cover"><style>:root{color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}html{scroll-padding-top:env(safe-area-inset-top,0px)}body{margin:0;padding:0;font:14px -apple-system,BlinkMacSystemFont,sans-serif;background:#fff;color:#000}img{max-width:100%}[hidden]:not([hidden=until-found i]){display:none!important}</style></head><body>
+<title>7-Day Growth Checklist</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Inter:wght@400;500;600&family=Bricolage+Grotesque:wght@600;700;800&display=swap">
+<style>
+/* Layout: call-sheet in a warm studio palette. Slow drifting glow behind the header, staggered entrances, tick-boxes that pop with a spark, a shimmering progress bar. */
+:root {
+  --bg: #FBF1E3;
+  --surface: #FFFAF2;
+  --surface-2: #F6E4CE;
+  --ink: #3B2217;
+  --ink-2: #7B5B49;
+  --line: #EBD3B8;
+  --accent: #CF4A1B;
+  --accent-ink: #FFF7EC;
+  --accent-soft: #F9D9BF;
+  --amber: #F0A03A;
+  --rose: #D9577A;
+  --done: #5C7A2E;
+  --grad-a: #C8431A;
+  --grad-b: #E58A1F;
+  --glow-1: rgba(240, 160, 58, .40);
+  --glow-2: rgba(217, 87, 122, .26);
+  --shadow: 0 1px 0 rgba(59, 34, 23, .04), 0 10px 26px -14px rgba(120, 60, 20, .35);
+  --font-display: "Bricolage Grotesque", "Trebuchet MS", "Helvetica Neue", Arial, sans-serif;
+  --font-body: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, "SF Mono", Menlo, monospace;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #1F130D;
+    --surface: #2B1B13;
+    --surface-2: #37241A;
+    --ink: #FBEBD8;
+    --ink-2: #CDAE95;
+    --line: #4B3326;
+    --accent: #FF8A4C;
+    --accent-ink: #2A1208;
+    --accent-soft: #4A2A18;
+    --amber: #FFC062;
+    --rose: #FF8DA8;
+    --done: #B3D17F;
+    --grad-a: #FF8A4C;
+    --grad-b: #FFC062;
+    --glow-1: rgba(255, 138, 76, .22);
+    --glow-2: rgba(255, 141, 168, .14);
+    --shadow: 0 12px 30px -16px rgba(0, 0, 0, .75);
+    color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #1F130D;
+  --surface: #2B1B13;
+  --surface-2: #37241A;
+  --ink: #FBEBD8;
+  --ink-2: #CDAE95;
+  --line: #4B3326;
+  --accent: #FF8A4C;
+  --accent-ink: #2A1208;
+  --accent-soft: #4A2A18;
+  --amber: #FFC062;
+  --rose: #FF8DA8;
+  --done: #B3D17F;
+  --grad-a: #FF8A4C;
+  --grad-b: #FFC062;
+  --glow-1: rgba(255, 138, 76, .22);
+  --glow-2: rgba(255, 141, 168, .14);
+  --shadow: 0 12px 30px -16px rgba(0, 0, 0, .75);
+  color-scheme: dark;
+}
+
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  position: relative;
+  overflow-x: clip;
+  background: var(--bg);
+  color: var(--ink);
+  font-family: var(--font-body);
+  font-size: 16px;
+  line-height: 1.55;
+  padding-block: 20px 56px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px));
+  padding-right: max(16px, env(safe-area-inset-right, 0px));
+}
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0 0 auto;
+  height: env(safe-area-inset-top, 0px);
+  z-index: 10;
+  background: var(--bg);
+}
+.wrap { max-width: 760px; margin-inline: auto; position: relative; z-index: 1; }
+
+/* Drifting warm glow behind the header */
+.glow { position: absolute; inset: 0 0 auto 0; height: 560px; overflow: hidden; pointer-events: none; z-index: 0; }
+.glow i { position: absolute; border-radius: 50%; filter: blur(60px); }
+.glow .g1 { width: 340px; height: 340px; left: -60px; top: -80px; background: var(--glow-1); animation: drift1 16s ease-in-out infinite alternate; }
+.glow .g2 { width: 300px; height: 300px; right: -40px; top: 40px; background: var(--glow-2); animation: drift2 19s ease-in-out infinite alternate; }
+.glow .g3 { width: 220px; height: 220px; left: 42%; top: 220px; background: var(--glow-1); animation: drift1 22s ease-in-out infinite alternate-reverse; }
+h1, h2, h3, p, ul { margin: 0; }
+ul { padding: 0; list-style: none; }
+button { font: inherit; color: inherit; cursor: pointer; }
+:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+
+.mono { font-family: var(--font-mono); }
+.eyebrow {
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--ink-2);
+}
+
+/* Header */
+.top { display: flex; flex-direction: column; gap: 12px; padding-bottom: 20px; }
+h1 {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: clamp(1.9rem, 6vw, 2.8rem);
+  line-height: 1.08;
+  letter-spacing: -0.02em;
+  text-wrap: balance;
+}
+.hl {
+  color: var(--accent);
+  background: linear-gradient(100deg, var(--grad-a), var(--grad-b), var(--grad-a));
+  background-size: 200% 100%;
+  -webkit-background-clip: text; background-clip: text;
+  -webkit-text-fill-color: transparent;
+  animation: hlshift 6s linear infinite;
+}
+.lede { color: var(--ink-2); max-width: 62ch; }
+.overall { display: flex; flex-direction: column; gap: 8px; margin-top: 4px; }
+.overall-row { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; flex-wrap: wrap; }
+.overall-num { font-family: var(--font-display); font-weight: 700; font-size: 1.15rem; font-variant-numeric: tabular-nums; display: inline-block; transform-origin: left center; }
+.bump { animation: bump .4s ease; }
+.bar { height: 8px; border-radius: 99px; background: var(--surface-2); overflow: hidden; }
+.bar > i {
+  display: block; height: 100%; width: 0; border-radius: 99px; position: relative; overflow: hidden;
+  background: linear-gradient(90deg, var(--grad-a), var(--amber));
+  transition: width .7s cubic-bezier(.2, .8, .2, 1);
+}
+.bar > i::after {
+  content: ""; position: absolute; inset: 0;
+  background: linear-gradient(100deg, transparent 30%, rgba(255, 255, 255, .5) 50%, transparent 70%);
+  transform: translateX(-100%);
+  animation: shimmer 2.6s ease-in-out infinite;
+}
+.linkbtn {
+  background: none; border: 0; padding: 4px 0;
+  font-family: var(--font-mono); font-size: 0.78rem; color: var(--ink-2);
+  text-decoration: underline; text-underline-offset: 3px;
+}
+
+/* Setup */
+.setup {
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  padding: 18px;
+  display: flex; flex-direction: column; gap: 14px;
+  margin-bottom: 20px;
+  box-shadow: var(--shadow);
+}
+.setup h2 { font-family: var(--font-display); font-size: 1.15rem; font-weight: 600; }
+.setup .hint { color: var(--ink-2); font-size: 0.9rem; max-width: 62ch; }
+.fields { display: grid; gap: 12px; grid-template-columns: 1fr; }
+@media (min-width: 640px) { .fields { grid-template-columns: 1fr 1fr; } .fields .wide { grid-column: 1 / -1; } }
+.field { display: flex; flex-direction: column; gap: 6px; min-width: 0; }
+.field label { font-size: 0.82rem; font-weight: 600; }
+.field input {
+  width: 100%;
+  font: inherit; font-size: 0.95rem;
+  padding: 10px 12px;
+  background: var(--bg);
+  color: var(--ink);
+  border: 1px solid var(--line);
+  border-radius: 8px;
+}
+.field input::placeholder { color: var(--ink-2); opacity: .75; }
+.field input:focus { border-color: var(--accent); }
+
+/* Day strip */
+.daynav {
+  position: sticky;
+  top: env(safe-area-inset-top, 0px);
+  z-index: 5;
+  background: var(--bg);
+  display: flex; gap: 8px;
+  overflow-x: auto;
+  padding-block: 10px;
+  margin-bottom: 12px;
+  scrollbar-width: thin;
+}
+.dtab {
+  flex: 1 0 auto;
+  min-width: 96px;
+  display: flex; flex-direction: column; gap: 2px; align-items: flex-start;
+  text-align: left;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  padding: 8px 10px 10px;
+  position: relative;
+  overflow: hidden;
+  transition: background .25s ease, color .25s ease, border-color .25s ease, transform .2s ease, box-shadow .25s ease;
+}
+.dtab .dl { font-family: var(--font-mono); font-size: 0.68rem; letter-spacing: .08em; color: var(--ink-2); }
+.dtab .dn { font-family: var(--font-display); font-weight: 600; font-size: 0.95rem; line-height: 1.2; }
+.dtab .dc { font-family: var(--font-mono); font-size: 0.72rem; color: var(--ink-2); font-variant-numeric: tabular-nums; }
+.dtab .db { position: absolute; left: 0; bottom: 0; height: 3px; width: 0; background: var(--amber); transition: width .6s cubic-bezier(.2, .8, .2, 1); }
+.dtab:hover { border-color: var(--accent); transform: translateY(-2px); }
+.dtab[aria-selected="true"] { background: var(--accent); border-color: var(--accent); color: var(--accent-ink); transform: translateY(-2px); box-shadow: var(--shadow); }
+.dtab.pulse { animation: tabpulse .9s ease-out; }
+.dtab[aria-selected="true"] .dl, .dtab[aria-selected="true"] .dc { color: var(--accent-ink); opacity: .85; }
+.dtab[aria-selected="true"] .db { background: var(--accent-ink); }
+.dtab.full:not([aria-selected="true"]) .dc { color: var(--done); font-weight: 500; }
+
+/* Day panel */
+.panel { scroll-margin-top: 6rem; display: flex; flex-direction: column; gap: 22px; }
+.dayhead { display: flex; flex-direction: column; gap: 8px; }
+.dayhead h2 {
+  font-family: var(--font-display); font-weight: 700;
+  font-size: clamp(1.5rem, 4.6vw, 2rem); line-height: 1.12; letter-spacing: -0.015em; text-wrap: balance;
+}
+.deliver { color: var(--ink-2); max-width: 62ch; }
+.deliver b { color: var(--ink); font-weight: 600; }
+.chips { display: flex; flex-wrap: wrap; gap: 6px; }
+.chip {
+  font-family: var(--font-mono); font-size: 0.72rem;
+  border: 1px solid var(--line); border-radius: 99px;
+  padding: 2px 10px; color: var(--ink); background: var(--accent-soft); border-color: transparent;
+}
+.group { display: flex; flex-direction: column; gap: 8px; }
+.ghead { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; }
+.ghead h3 {
+  font-family: var(--font-mono); font-weight: 500;
+  font-size: 0.78rem; letter-spacing: .08em; text-transform: uppercase;
+}
+.ghead span { font-family: var(--font-mono); font-size: 0.72rem; color: var(--ink-2); white-space: nowrap; }
+.card { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; overflow: hidden; box-shadow: var(--shadow); }
+.card > li + li { border-top: 1px solid var(--line); }
+.row { display: flex; gap: 12px; align-items: flex-start; padding: 14px 16px; cursor: pointer; transition: background .2s ease; }
+.row:hover { background: color-mix(in srgb, var(--accent-soft) 50%, transparent); }
+.row:hover .box { border-color: var(--accent); }
+.sr { position: absolute; opacity: 0; width: 1px; height: 1px; margin: 0; pointer-events: none; }
+.box {
+  flex: 0 0 22px; width: 22px; height: 22px; margin-top: 2px;
+  border: 2px solid var(--ink-2); border-radius: 6px;
+  display: grid; place-items: center;
+  transition: background .18s ease, border-color .18s ease;
+}
+.box.pop { animation: pop .5s cubic-bezier(.3, 1.6, .5, 1); }
+.box::after {
+  content: ""; width: 10px; height: 5px;
+  border-left: 2.5px solid var(--accent-ink); border-bottom: 2.5px solid var(--accent-ink);
+  transform: rotate(-45deg) translate(1px, -1px);
+  opacity: 0;
+}
+.sr:checked + .box { background: var(--accent); border-color: var(--accent); }
+.sr:checked + .box::after { opacity: 1; }
+.sr:focus-visible + .box { outline: 2px solid var(--accent); outline-offset: 2px; }
+.itext { display: flex; flex-direction: column; gap: 3px; min-width: 0; }
+.ititle { font-weight: 600; line-height: 1.4; overflow-wrap: anywhere; transition: color .3s ease; }
+.idesc { color: var(--ink-2); font-size: 0.92rem; overflow-wrap: anywhere; max-width: 64ch; }
+.sr:checked ~ .itext .ititle { color: var(--ink-2); text-decoration: line-through; text-decoration-color: var(--ink-2); }
+
+.pbox { margin: -4px 16px 14px 50px; border: 1px solid var(--line); border-radius: 8px; background: var(--surface-2); overflow: hidden; }
+.phead {
+  display: flex; justify-content: space-between; align-items: center; gap: 10px;
+  padding: 6px 6px 6px 12px; border-bottom: 1px solid var(--line);
+}
+.phead span { font-family: var(--font-mono); font-size: 0.7rem; letter-spacing: .08em; text-transform: uppercase; color: var(--ink-2); }
+.copy {
+  font-family: var(--font-mono); font-size: 0.75rem;
+  background: var(--surface); border: 1px solid var(--line); border-radius: 6px;
+  padding: 4px 10px;
+}
+.copy { transition: transform .15s ease, border-color .15s ease; }
+.copy:hover { border-color: var(--accent); transform: translateY(-1px); }
+.copy.ok { animation: flash .8s ease; }
+.pbox pre {
+  margin: 0; padding: 10px 12px;
+  font-family: var(--font-mono); font-size: 0.8rem; line-height: 1.55;
+  white-space: pre-wrap; overflow-wrap: anywhere;
+}
+
+.pager { display: flex; justify-content: space-between; gap: 10px; flex-wrap: wrap; }
+.pbtn {
+  font-weight: 600; font-size: 0.92rem;
+  background: var(--surface); border: 1px solid var(--line); border-radius: 10px;
+  padding: 10px 16px;
+}
+.pbtn { transition: transform .15s ease, border-color .15s ease, box-shadow .15s ease; }
+.pbtn:hover { border-color: var(--accent); transform: translateY(-2px); box-shadow: var(--shadow); }
+.pbtn.primary { background: var(--accent); border-color: var(--accent); color: var(--accent-ink); }
+.pbtn[hidden] { display: none !important; }
+
+/* Rules */
+.below { margin-top: 44px; display: grid; gap: 24px; grid-template-columns: 1fr; }
+@media (min-width: 700px) { .below { grid-template-columns: 3fr 2fr; } }
+.below section { min-width: 0; display: flex; flex-direction: column; gap: 10px; }
+.below h2 { font-family: var(--font-display); font-size: 1.15rem; font-weight: 600; }
+.rules li, .tools li {
+  position: relative; padding: 9px 0 9px 22px; border-top: 1px solid var(--line);
+  font-size: 0.93rem; overflow-wrap: anywhere;
+}
+.rules li::before, .tools li::before {
+  content: ""; position: absolute; left: 2px; top: 1.05rem; width: 8px; height: 8px;
+  border-radius: 2px; background: var(--accent);
+}
+.rules b, .tools b { font-weight: 600; }
+.foot { margin-top: 32px; color: var(--ink-2); font-size: 0.85rem; }
+
+@media (max-width: 480px) { .pbox { margin-left: 16px; } }
+
+/* Motion */
+@keyframes rise { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: none; } }
+@keyframes fade { from { opacity: 0; } to { opacity: 1; } }
+@keyframes shimmer { to { transform: translateX(100%); } }
+@keyframes drift1 { from { transform: translate(0, 0) scale(1); } to { transform: translate(60px, 40px) scale(1.15); } }
+@keyframes drift2 { from { transform: translate(0, 0) scale(1.1); } to { transform: translate(-50px, 30px) scale(.92); } }
+@keyframes pop { 0% { transform: scale(1); } 40% { transform: scale(1.3); } 100% { transform: scale(1); } }
+@keyframes bump { 0% { transform: scale(1); } 40% { transform: scale(1.1); } 100% { transform: scale(1); } }
+@keyframes hlshift { to { background-position: 200% 0; } }
+@keyframes tabpulse { 0% { box-shadow: 0 0 0 0 var(--amber); } 100% { box-shadow: 0 0 0 14px transparent; } }
+@keyframes flash { 0% { background: var(--amber); } 100% { background: var(--surface); } }
+@keyframes fly { from { opacity: 1; } to { opacity: 0; transform: translate(var(--dx), var(--dy)) rotate(var(--rot)) scale(.5); } }
+
+.top > * { animation: rise .6s cubic-bezier(.2, .8, .2, 1) both; }
+.top > :nth-child(1) { animation-delay: .02s; }
+.top > :nth-child(2) { animation-delay: .09s; }
+.top > :nth-child(3) { animation-delay: .17s; }
+.top > :nth-child(4) { animation-delay: .25s; }
+.setup { animation: rise .6s cubic-bezier(.2, .8, .2, 1) .32s both; }
+.daynav { animation: fade .6s ease .4s both; }
+.panel > .dayhead, .panel > .pager { animation: rise .55s cubic-bezier(.2, .8, .2, 1) both; animation-delay: calc(var(--i, 0) * 80ms); }
+.group .ghead { animation: fade .5s ease both; animation-delay: calc(var(--i, 0) * 80ms); }
+.card > li { animation: rise .5s cubic-bezier(.2, .8, .2, 1) both; animation-delay: calc(var(--i, 0) * 80ms + var(--j, 0) * 50ms); }
+
+.fx { position: fixed; inset: 0; overflow: hidden; pointer-events: none; z-index: 50; }
+.fx .p { position: absolute; width: 8px; height: 12px; border-radius: 2px; animation: fly .95s cubic-bezier(.15, .7, .3, 1) forwards; }
+.fx .c0 { background: var(--accent); }
+.fx .c1 { background: var(--amber); }
+.fx .c2 { background: var(--rose); }
+.fx .c3 { background: var(--done); }
+.toast {
+  position: fixed; left: 50%; bottom: calc(20px + env(safe-area-inset-bottom, 0px)); z-index: 60;
+  max-width: calc(100% - 32px);
+  transform: translate(-50%, 24px); opacity: 0; pointer-events: none;
+  background: var(--ink); color: var(--bg);
+  padding: 10px 18px; border-radius: 99px; font-weight: 600; font-size: .92rem; text-align: center;
+  box-shadow: var(--shadow);
+  transition: transform .45s cubic-bezier(.2, 1.2, .4, 1), opacity .3s ease;
+}
+.toast.show { transform: translate(-50%, 0); opacity: 1; }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation: none !important; transition: none !important; }
+}
+</style>
+
+<div class="glow" aria-hidden="true"><i class="g1"></i><i class="g2"></i><i class="g3"></i></div>
+
+<div class="wrap">
+  <header class="top">
+    <p class="eyebrow">7 days &middot; any niche &middot; free tools only</p>
+    <h1>7-Day Instagram <span class="hl">Growth</span> Checklist</h1>
+    <p class="lede">One week built on three habits: study what already works, script Reels you can actually finish, and use Stories to start conversations. Tick items as you go. Every prompt below runs one of three skills (ig-viral, ig-reel, ig-story) and fills in your niche automatically.</p>
+    <div class="overall">
+      <div class="overall-row">
+        <span class="overall-num" id="overall-num">0 of 0 done</span>
+        <button class="linkbtn" id="reset" type="button">Reset checklist</button>
+      </div>
+      <div class="bar" role="progressbar" aria-label="Overall progress" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" id="overall-bar"><i></i></div>
+    </div>
+  </header>
+
+  <section class="setup" aria-labelledby="setup-h">
+    <h2 id="setup-h">Your setup</h2>
+    <p class="hint">Fill these in once. They flow into every prompt, so the same checklist works for any niche. The examples in grey are only examples.</p>
+    <div class="fields">
+      <div class="field">
+        <label for="in-niche">Your niche</label>
+        <input id="in-niche" type="text" autocomplete="off" placeholder="e.g. home bakers, freelance designers">
+      </div>
+      <div class="field">
+        <label for="in-audience">Who it is for</label>
+        <input id="in-audience" type="text" autocomplete="off" placeholder="e.g. beginners who want to start selling">
+      </div>
+      <div class="field wide">
+        <label for="in-proof">One specific, true result you can talk about</label>
+        <input id="in-proof" type="text" autocomplete="off" placeholder="e.g. cut proposal time from 5 hours to 20 minutes">
+      </div>
+    </div>
+    <p class="hint">Use real numbers only. This becomes your first Reel idea on Day 2.</p>
+  </section>
+
+  <nav class="daynav" id="daynav" aria-label="Days"></nav>
+  <main class="panel" id="panel" aria-live="polite"></main>
+
+  <div class="below">
+    <section class="rules" aria-labelledby="rules-h">
+      <h2 id="rules-h">Ground rules that keep the account safe</h2>
+      <ul>
+        <li><b>Copy the formula, never the video.</b> Take the hook shape, structure, length and cut pattern. Not their script, voice or edit.</li>
+        <li><b>Never share your Instagram password</b> with a tool or a person. Do the research while you are logged in yourself.</li>
+        <li><b>Research by hand.</b> About 10 accounts and a dozen Reels each is plenty. Scrapers and bulk automation can get an account action-blocked.</li>
+        <li><b>Raw views prove nothing.</b> Compare views to that account's own median. Above 3x is a signal, below 1.5x is a normal day.</li>
+        <li><b>One idea per Reel, one ask at the end.</b> Comment a keyword, save, or follow. Pick one.</li>
+        <li><b>No invented results.</b> No made-up clients, revenue or numbers. If you do not have one, go and get a real one.</li>
+        <li><b>They act first, then you reply.</b> Keyword DMs go through Instagram's own tools or approved partners. No bulk DMs to people who never interacted.</li>
+        <li><b>You post, not the skills.</b> Nothing here publishes for you.</li>
+        <li><b>Re-run research monthly, not daily.</b> Hook formulas last a season.</li>
+      </ul>
+    </section>
+    <section class="tools" aria-labelledby="tools-h">
+      <h2 id="tools-h">Free tools only</h2>
+      <ul>
+        <li><b>Instagram app:</b> Insights on a professional account, Saved collections, stickers, built-in captions.</li>
+        <li><b>Your phone camera</b> and a window for daylight.</li>
+        <li><b>Notes app or Google Sheets</b> for the capture table and your log.</li>
+        <li><b>A free editor</b> such as CapCut or your phone's built-in one for cuts and captions.</li>
+        <li><b>YouTube Shorts:</b> public view counts, no login, a second source for hook research.</li>
+      </ul>
+    </section>
+  </div>
+  <p class="foot">Your ticks and setup answers are saved in this browser only.</p>
+</div>
+
+<div class="fx" id="fx" aria-hidden="true"></div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function () {
+  var KEY = "ig7-checklist-v1";
+  var state = { c: {}, s: { niche: "", audience: "", proof: "" } };
+  try {
+    var raw = localStorage.getItem(KEY);
+    if (raw) {
+      var p = JSON.parse(raw);
+      if (p && p.c) state.c = p.c;
+      if (p && p.s) state.s = Object.assign(state.s, p.s);
+    }
+  } catch (e) {}
+  function save() { try { localStorage.setItem(KEY, JSON.stringify(state)); } catch (e) {} }
+
+  var DAYS = [
+    {
+      name: "Research", title: "Find what already works",
+      deliver: "A swipe file with your top 3 hook formulas, and your first Stories live.",
+      uses: ["ig-viral", "ig-story"],
+      groups: [
+        { name: "Set up", time: "15 min", items: [
+          { t: "Fill in the three setup fields at the top of this page", d: "Niche, audience, and one true result with a number. One short line each." },
+          { t: "Switch to a professional (creator or business) account if you have not", d: "It is free and unlocks Insights, which you need on Day 5." },
+          { t: "Open your own Saved collection and note the 5 Reels you saved most recently", d: "This is the fastest research corpus there is. It is already filtered by your own taste." }
+        ]},
+        { name: "Pick accounts to study", time: "20 min", items: [
+          { t: "List 4 direct accounts", d: "Same niche, same offer, slightly ahead of you. Stay within about 10x of your follower count. A formula that works at 2M followers often works because it is at 2M." },
+          { t: "List 4 adjacent accounts", d: "Different niche, same audience. Formats get borrowed from here before anyone in your niche has them." },
+          { t: "List 2 to 4 outsized accounts", d: "Much bigger accounts. Use them for format only, never for posting cadence or tone." }
+        ]},
+        { name: "Capture by hand", time: "45 min", items: [
+          { t: "For each account, write down at least 4 recent Reels. Aim for 40 in total", d: "Columns: handle, followers, median views of their last 12 Reels, this Reel's views, the hook word for word (including bad grammar), length in seconds, and what they asked for at the end. Notes or Google Sheets both work." },
+          { t: "Work out the outlier multiple for each: views divided by that account's median", d: "Keep anything above 3x. Ignore anything below 1.5x, however big the view count looks." },
+          { t: "Optional: add 10 Reels from YouTube Shorts in your niche", d: "Public view counts and no login. Read the spoken first 3 seconds as the hook." }
+        ]},
+        { name: "Run ig-viral", time: "15 min", items: [
+          { t: "Paste your table into ig-viral and let it rank and name the formulas", d: "It names each hook's formula and shows which formulas appear mostly in the top third.",
+            p: "/instagram-agent:ig-viral Niche: {niche}. Audience: {audience}.\nHere is my captured table (account, followers, median, views, hook):\n[paste your table]\nRank by outlier multiple against each account's own median, name the hook formula for each, list the unclassified hooks, and write my version of the top 3 formulas." },
+          { t: "Read the result with three questions", d: "Which formulas over-index (a formula needs about 4 appearances to count)? What do the top Reels share in length, first frame and where the ask sits? What do the unclassified hooks have in common?" },
+          { t: "Write down your top 3 formulas and your sample size", d: "For example '40 Reels, 7 accounts'. Under 12 Reels is a weak signal, so mark it as a guess." }
+        ]},
+        { name: "Stories", time: "10 min", items: [
+          { t: "Post a 3-frame intro Story", d: "Frame 1 has your face or hand in it. Frame 2 says what you are posting this week. Frame 3 is a question box asking your audience about their biggest struggle.",
+            p: "/instagram-agent:ig-story Day 1 intro Stories for {niche}. 3 frames, a face or hand in frame 1, ending with a question box that collects the exact words {audience} use about their biggest struggle." }
+        ]}
+      ]
+    },
+    {
+      name: "Reel one", title: "Script, shoot and post your first Reel",
+      deliver: "One Reel posted, built on a scored hook and a timed script.",
+      uses: ["ig-reel", "ig-story"],
+      groups: [
+        { name: "Pick the idea", time: "10 min", items: [
+          { t: "Choose one idea: your one true result from the setup", d: "One idea per Reel. If the script has two ideas, it is two Reels." },
+          { t: "Confirm you have a real number in it", d: "Numbers beat adjectives. '4,200 rupees' beats 'a lot'. If you have no number yet, go and get one. Never invent one." }
+        ]},
+        { name: "Write it with ig-reel", time: "25 min", items: [
+          { t: "Ask for 3 hooks from 3 different formulas, then score them", d: "Use the top formulas from your swipe file. If the best hook scores under 50, change the idea, not the wording.",
+            p: "/instagram-agent:ig-reel Idea: {proof}. Niche: {niche}. Give me 3 hooks from 3 different formulas (use my swipe file if it exists), score them, then script and time the winner at 25 to 30 seconds." },
+          { t: "Check the script is plain spoken language", d: "Contractions, short lines, nothing you would have to rehearse. No greeting, no 'in this video', no logo sting. Start at the sentence you would normally reach at second six." },
+          { t: "Fix every flag in the beat sheet", d: "Hook inside 3 seconds. No beat longer than 4 seconds. The frame changes every beat. The last line echoes one word from the hook so the replay loops cleanly." },
+          { t: "Write the on-screen text as its own script", d: "6 words or fewer per card. The hook card is on screen at frame 1. Safe zone on 1080x1920: nothing above y=230, nothing below y=1440, keep the right 230 pixels clear. Burn in captions for the body." }
+        ]},
+        { name: "Shoot and post", time: "45 min", items: [
+          { t: "Shoot vertical with motion in the first frame", d: "A moving hand or a step forward beats a static face. Natural light from a window is enough." },
+          { t: "Edit so something changes on screen every beat", d: "A static shot for 8 seconds is where people leave." },
+          { t: "Write a caption whose first line survives the '... more' cut", d: "End with one ask only: comment a keyword, save it, or follow." },
+          { t: "Post it, then log the date, the formula used and the first line in your notes", d: "That log is what makes Day 5 and Day 7 useful." }
+        ]},
+        { name: "Stories", time: "15 min", items: [
+          { t: "Before posting: run a poll with your two best hooks", d: "It costs one frame and tells you which hook your followers pick.",
+            p: "/instagram-agent:ig-story Stories around a Reel about: {proof}. One poll frame comparing my two best hooks, and after posting one frame that sends people to the Reel with a reason to watch, not a bare repost." },
+          { t: "After posting: one frame that sends people to the Reel and says why", d: "Say what the Reel is about or what happened in the comments. A bare repost with no comment is the most ignored frame on the platform." },
+          { t: "Reply to every answer from yesterday's question box", d: "Keep it to one or two lines each. Copy the exact phrases into your notes, you will use them tomorrow." }
+        ]}
+      ]
+    },
+    {
+      name: "Stories", title: "Turn followers into conversations",
+      deliver: "A 5-frame Story with one ask, a script ready for Reel two, and 5 real comments left.",
+      uses: ["ig-story", "ig-reel"],
+      groups: [
+        { name: "Mine your audience's words", time: "15 min", items: [
+          { t: "Copy 5 phrases word for word from the question-box answers", d: "These are your next hooks, captions and DM openers, written by your audience. Do not tidy the grammar." }
+        ]},
+        { name: "Today's 5-frame Story", time: "20 min", items: [
+          { t: "Build the 5-frame shape", d: "Frame 1 opens with something happening today and a face or hand in it. Frames 2 and 3 are the content: the process, the result or the mistake. Frame 4 is the ask. Frame 5 closes with the answer or tomorrow's setup.",
+            p: "/instagram-agent:ig-story Day 3 sequence, 5 frames, for {niche}. Open with a face or hand, put the ask sticker at frame 4, close with the outcome. Base it on my audience's own words:\n[paste 2 or 3 phrases from your question box]" },
+          { t: "Put the ask at frame 4, not frame 7", d: "Completion drops with every tap. The ask should be seen by the people who are still watching." },
+          { t: "Pick the sticker by its job", d: "Poll for volume of response. Question box for exact words. Quiz to correct a common mistake. Link only if there is a real place to send people." },
+          { t: "Keep text inside the safe middle and one idea per frame", d: "On 1080x1920, nothing above y=250 and nothing below y=1600. Talk to one person, using 'you' in the singular." }
+        ]},
+        { name: "Reply and engage", time: "20 min", items: [
+          { t: "Reply to everyone who voted or answered", d: "They spoke first, so you reply. That is the whole funnel." },
+          { t: "Leave 5 comments on posts in your niche, each with a real opinion", d: "Not 'great post'. One specific reaction, question or addition per comment." }
+        ]},
+        { name: "Prepare Reel two", time: "20 min", items: [
+          { t: "Write the script for Reel two. Do not shoot it yet", d: "Use the second-best formula from your swipe file. Time it with the beat sheet and fix every flag.",
+            p: "/instagram-agent:ig-reel Script only, I will shoot tomorrow. Idea: [your second idea for {niche}]. Use the second-best formula from my swipe file. 3 scored hooks, then script and beat sheet at about 30 seconds." }
+        ]}
+      ]
+    },
+    {
+      name: "Reel two", title: "Shoot a Reel from your audience's own words",
+      deliver: "Reel two posted, plus a quiz Story that teaches by letting people guess.",
+      uses: ["ig-reel", "ig-story"],
+      groups: [
+        { name: "Hook from their words", time: "20 min", items: [
+          { t: "Choose one of yesterday's 5 phrases as the hook source", d: "Pick the one with the strongest emotion or the clearest problem." },
+          { t: "Ask ig-reel for 3 scored hooks built on that phrase", d: "Audience words are formula #16 in the hook set. Add a second and third formula so the three options are different.",
+            p: "/instagram-agent:ig-reel Idea built from this audience phrase: \"[paste one phrase word for word]\". Niche: {niche}. Use formula #16 plus two other formulas, score all 3 hooks, then script and beat sheet." },
+          { t: "Pick the winner and rerun the beat sheet until it is clean", d: "Hook inside 3 seconds, no beat over 4 seconds, loop word in the last line." }
+        ]},
+        { name: "Shoot and post", time: "40 min", items: [
+          { t: "Shoot with a different first frame from Reel one", d: "Different location, angle or action. It keeps your grid from looking like one video repeated." },
+          { t: "Add 6-word-or-less on-screen cards inside the safe zone", d: "Nothing above y=230, nothing below y=1440, right 230 pixels clear." },
+          { t: "Post with one ask, then log the formula and first line", d: "Same log as Day 2." },
+          { t: "Reply to the comments that come in, in your own words", d: "Each reply is a small conversation. Answer questions with specifics." }
+        ]},
+        { name: "Stories", time: "15 min", items: [
+          { t: "Post a 4-frame sequence with a quiz sticker at frame 4", d: "Choose the most common misconception in your niche. The quiz teaches by letting people be wrong first.",
+            p: "/instagram-agent:ig-story 4-frame sequence for {niche} with a quiz sticker at frame 4 about the most common misconception {audience} have. Face or hand in frame 1, correct answer explained in frame 5." },
+          { t: "Reply to every quiz answer that comes in", d: "A wrong answer is the best opening for a reply." }
+        ]}
+      ]
+    },
+    {
+      name: "Numbers", title: "Read your numbers and keep what worked",
+      deliver: "A plain-language read of Reels one and two, and a script for Reel three.",
+      uses: ["ig-reel", "ig-story"],
+      groups: [
+        { name: "Read Insights (free)", time: "25 min", items: [
+          { t: "Open Insights for both Reels and note views, average watch time, shares, saves and follows", d: "Write the numbers next to the hook and formula you logged." },
+          { t: "Work out your own median from your last 12 posts and compare each Reel to it", d: "Same outlier multiple you used on other accounts. Above 3x means repeat the shape. Below 1.5x is a normal day." },
+          { t: "Diagnose with the simple version", d: "People leave in the first 3 seconds: the hook is weak. They leave mid-way: the body is too static. Views but no follows: check your bio, your niche signal and your ask." },
+          { t: "Do not re-run ig-viral yet", d: "Research is a monthly habit. Formulas last a season, not a week." }
+        ]},
+        { name: "Prepare Reel three", time: "25 min", items: [
+          { t: "Remake the better Reel in the same formula with a new story and a new number", d: "Keep the shape, change the content. This is how a formula becomes your own.",
+            p: "/instagram-agent:ig-reel Remake my best Reel in the same formula with a new idea. Best hook so far: \"[paste]\". New idea: [your idea for {niche}]. 3 scored hooks, script, beat sheet at about 30 seconds." },
+          { t: "Time it and fix every flag in the beat sheet", d: "Shoot it tomorrow." }
+        ]},
+        { name: "Stories", time: "15 min", items: [
+          { t: "Post a 5-frame 'what my numbers showed' Story, including one thing that flopped", d: "Honest, specific, one idea per frame. End with a poll about what you should make next.",
+            p: "/instagram-agent:ig-story Day 5 sequence, 5 frames, sharing what my first two Reels taught me in {niche}, including one thing that flopped. Poll at frame 4 asking what to make next." },
+          { t: "Reply to every poll vote and DM", d: "Anyone who answered the poll has raised their hand." },
+          { t: "Leave 5 more real comments in your niche", d: "Same rule as Day 3: one specific reaction each." }
+        ]}
+      ]
+    },
+    {
+      name: "Reel three", title: "Shoot Reel three and sell in Stories",
+      deliver: "Reel three posted and a 5-frame sell sequence that starts DMs.",
+      uses: ["ig-reel", "ig-story"],
+      groups: [
+        { name: "Reel three", time: "50 min", items: [
+          { t: "Shoot and edit Reel three from yesterday's script", d: "Frame changes every beat, hook card up at frame 1, captions burned in." },
+          { t: "End with exactly one ask", d: "Comment a keyword, save it, or follow. Not all three." },
+          { t: "Post it and log the date, formula and first line", d: "Same log as before." }
+        ]},
+        { name: "Sell in Stories, not in posts", time: "25 min", items: [
+          { t: "Only if you have something to offer: write the sell sequence", d: "Three frames of context, one frame of offer, one frame of proof. That sequence converts better than a feed post about the same thing and costs no reach. If you have no offer, use the same shape for a free resource.",
+            p: "/instagram-agent:ig-story Sell sequence for [your offer or free resource] to {audience}: 3 frames of context, 1 frame of offer, 1 frame of proof. The proof must come from my real result: {proof}. No invented numbers or testimonials." },
+          { t: "Check the proof frame uses only real results", d: "Your own number from the setup, or a screenshot you have permission to show. Nothing made up." },
+          { t: "Add a link sticker only if the destination is real", d: "A countdown sticker is only for a real deadline." }
+        ]},
+        { name: "Start DMs honestly", time: "15 min", items: [
+          { t: "Reply to everyone who answered a sticker or commented the keyword", d: "They acted first, so you reply. Keep the first message short and about their answer." },
+          { t: "Do not message people who never interacted", d: "Bulk DMs to strangers are what gets accounts restricted." }
+        ]}
+      ]
+    },
+    {
+      name: "Lock it in", title: "Review the week and plan the next one",
+      deliver: "A scored week, an updated swipe file, three scripts batched and a date for the next research run.",
+      uses: ["ig-viral", "ig-reel", "ig-story"],
+      groups: [
+        { name: "Score the week", time: "20 min", items: [
+          { t: "Count what you shipped", d: "Reels posted (goal 3), days with Stories (goal 7), replies sent, comments left." },
+          { t: "Name your best Reel and your worst, with the formula for each", d: "One sentence on why you think each landed the way it did." },
+          { t: "Write one sentence: what I will stop making", d: "Cutting is as useful as repeating." }
+        ]},
+        { name: "Update your evidence", time: "15 min", items: [
+          { t: "Add your 3 Reels to the swipe file with their outlier multiples", d: "Now it holds your own results next to what you studied on Day 1." },
+          { t: "Mark which formulas held for you and which did not", d: "Your data beats the defaults." }
+        ]},
+        { name: "Batch next week", time: "40 min", items: [
+          { t: "Script 3 Reels for next week, each from a different formula, each scored", d: "Time them all with the beat sheet before you close the session.",
+            p: "/instagram-agent:ig-reel Batch 3 scripts for next week in {niche}, each from a different formula, each scored, each 20 to 35 seconds. Ideas: [idea 1], [idea 2], [idea 3]. Use my swipe file." },
+          { t: "Plan 7 days of Stories with the 5-frame shape as a template", d: "One ask sticker per day, placed at frame 4.",
+            p: "/instagram-agent:ig-story Plan next week's Stories for {niche} for {audience}. 7 days, 3 to 5 frames each, one ask sticker at frame 4 each day. Mix poll, question box, quiz and one sell sequence." }
+        ]},
+        { name: "Keep it going", time: "5 min", items: [
+          { t: "Put a research day in your calendar for 4 weeks from today", d: "That is when you re-run ig-viral on a fresh set of accounts.",
+            p: "/instagram-agent:ig-viral Niche: {niche}. Monthly refresh. Here is my new captured table:\n[paste your table]\nCompare to my last swipe file and tell me which formulas are still over-indexing." }
+        ]}
+      ]
+    }
+  ];
+
+  var totalItems = 0;
+  DAYS.forEach(function (d, di) {
+    d.n = di + 1;
+    d.total = 0;
+    d.groups.forEach(function (g, gi) {
+      g.items.forEach(function (it, ii) {
+        it.id = "d" + d.n + "-" + gi + "-" + ii;
+        d.total++; totalItems++;
+      });
+    });
+  });
+
+  var FALLBACK = {
+    niche: "[your niche]",
+    audience: "[who it is for]",
+    proof: "[one specific true result with a number]"
+  };
+  function fill(tpl) {
+    return tpl.replace(/\{(niche|audience|proof)\}/g, function (m, k) {
+      var v = (state.s[k] || "").trim();
+      return v || FALLBACK[k];
+    });
+  }
+
+  function el(tag, cls, text) {
+    var n = document.createElement(tag);
+    if (cls) n.className = cls;
+    if (text != null) n.textContent = text;
+    return n;
+  }
+  function doneCount(d) {
+    var c = 0;
+    d.groups.forEach(function (g) { g.items.forEach(function (it) { if (state.c[it.id]) c++; }); });
+    return c;
+  }
+
+  var nav = document.getElementById("daynav");
+  var panel = document.getElementById("panel");
+  var tabs = [];
+  var current = 1;
+  var promptEls = [];
+
+  DAYS.forEach(function (d) {
+    var b = el("button", "dtab");
+    b.type = "button";
+    b.setAttribute("role", "tab");
+    b.appendChild(el("span", "dl", "DAY " + d.n));
+    b.appendChild(el("span", "dn", d.name));
+    var dc = el("span", "dc", "0/" + d.total);
+    b.appendChild(dc);
+    var db = el("span", "db");
+    b.appendChild(db);
+    b.addEventListener("click", function () {
+      select(d.n, false);
+      if (location.hash !== "#day-" + d.n) location.hash = "day-" + d.n;
+    });
+    nav.appendChild(b);
+    tabs.push({ b: b, dc: dc, db: db, d: d });
+  });
+
+  var calm = false;
+  try { calm = window.matchMedia("(prefers-reduced-motion: reduce)").matches; } catch (e) {}
+  var fx = document.getElementById("fx");
+  var toastEl = document.getElementById("toast");
+  var toastTimer = null;
+  var prevAll = null;
+
+  function replay(n, cls) {
+    n.classList.remove(cls);
+    void n.offsetWidth;
+    n.classList.add(cls);
+  }
+  function spark(anchor, n, big) {
+    if (calm) return;
+    var r = anchor.getBoundingClientRect();
+    var cx = r.left + r.width / 2, cy = r.top + r.height / 2;
+    for (var k = 0; k < n; k++) {
+      var p = document.createElement("i");
+      p.className = "p c" + (k % 4);
+      var a = Math.random() * Math.PI * 2;
+      var dist = (big ? 70 : 24) + Math.random() * (big ? 130 : 26);
+      p.style.left = cx + "px";
+      p.style.top = cy + "px";
+      p.style.setProperty("--dx", (Math.cos(a) * dist) + "px");
+      p.style.setProperty("--dy", (Math.sin(a) * dist - (big ? 40 : 0)) + "px");
+      p.style.setProperty("--rot", (Math.random() * 540 - 270) + "deg");
+      fx.appendChild(p);
+      (function (node) {
+        setTimeout(function () { if (node.parentNode) node.parentNode.removeChild(node); }, 1100);
+      })(p);
+    }
+  }
+  function showToast(msg) {
+    toastEl.textContent = msg;
+    toastEl.classList.add("show");
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function () { toastEl.classList.remove("show"); }, 3200);
+  }
+  function celebrate(d, anchor) {
+    var all = 0;
+    DAYS.forEach(function (x) { all += doneCount(x); });
+    spark(anchor, 30, true);
+    replay(tabs[d.n - 1].b, "pulse");
+    showToast(all === totalItems
+      ? "Week complete. All seven days done."
+      : "Day " + d.n + " complete." + (d.n < 7 ? " On to day " + (d.n + 1) + "." : ""));
+  }
+
+  function updateProgress() {
+    var all = 0;
+    tabs.forEach(function (t) {
+      var c = doneCount(t.d);
+      all += c;
+      t.dc.textContent = c + "/" + t.d.total;
+      t.db.style.width = (100 * c / t.d.total) + "%";
+      t.b.classList.toggle("full", c === t.d.total);
+      t.b.setAttribute("aria-selected", t.d.n === current ? "true" : "false");
+    });
+    var numEl = document.getElementById("overall-num");
+    numEl.textContent = all + " of " + totalItems + " done";
+    if (prevAll !== null && all !== prevAll) replay(numEl, "bump");
+    prevAll = all;
+    var bar = document.getElementById("overall-bar");
+    var pct = Math.round(100 * all / totalItems);
+    bar.setAttribute("aria-valuenow", String(pct));
+    bar.firstElementChild.style.width = pct + "%";
+  }
+
+  function updatePrompts() {
+    promptEls.forEach(function (x) { x.pre.textContent = fill(x.tpl); });
+  }
+
+  function copyPrompt(btn, pre, tpl) {
+    var text = fill(tpl);
+    var reset = function () { setTimeout(function () { btn.textContent = "Copy prompt"; }, 1800); };
+    var fallback = function () {
+      try {
+        var r = document.createRange();
+        r.selectNodeContents(pre);
+        var sel = window.getSelection();
+        sel.removeAllRanges();
+        sel.addRange(r);
+      } catch (e) {}
+      btn.textContent = "Selected, press copy";
+      reset();
+    };
+    try {
+      navigator.clipboard.writeText(text).then(function () {
+        btn.textContent = "Copied";
+        replay(btn, "ok");
+        reset();
+      }, fallback);
+    } catch (e) { fallback(); }
+  }
+
+  function renderPanel() {
+    var d = DAYS[current - 1];
+    panel.textContent = "";
+    promptEls = [];
+
+    var head = el("div", "dayhead");
+    head.appendChild(el("p", "eyebrow", "Day " + d.n + " of 7"));
+    head.appendChild(el("h2", null, d.title));
+    var dv = el("p", "deliver");
+    dv.appendChild(el("b", null, "Deliverable: "));
+    dv.appendChild(document.createTextNode(d.deliver));
+    head.appendChild(dv);
+    var chips = el("div", "chips");
+    d.uses.forEach(function (u) { chips.appendChild(el("span", "chip", u)); });
+    head.appendChild(chips);
+    head.style.setProperty("--i", 0);
+    panel.appendChild(head);
+
+    d.groups.forEach(function (g, gi) {
+      var grp = el("section", "group");
+      grp.style.setProperty("--i", gi + 1);
+      var gh = el("div", "ghead");
+      gh.appendChild(el("h3", null, g.name));
+      gh.appendChild(el("span", null, g.time));
+      grp.appendChild(gh);
+      var ul = el("ul", "card");
+      g.items.forEach(function (it, ii) {
+        var li = el("li");
+        li.style.setProperty("--j", ii);
+        var lab = el("label", "row");
+        var cb = el("input", "sr");
+        cb.type = "checkbox";
+        cb.id = "chk-" + it.id;
+        cb.checked = !!state.c[it.id];
+        var box = el("span", "box");
+        cb.addEventListener("change", function () {
+          var before = doneCount(d);
+          if (cb.checked) state.c[it.id] = true; else delete state.c[it.id];
+          save();
+          updateProgress();
+          if (cb.checked) {
+            replay(box, "pop");
+            spark(box, 9, false);
+            if (before < d.total && doneCount(d) === d.total) celebrate(d, box);
+          }
+        });
+        lab.appendChild(cb);
+        lab.appendChild(box);
+        var tx = el("div", "itext");
+        tx.appendChild(el("span", "ititle", it.t));
+        if (it.d) tx.appendChild(el("span", "idesc", it.d));
+        lab.appendChild(tx);
+        li.appendChild(lab);
+        if (it.p) {
+          var pb = el("div", "pbox");
+          var ph = el("div", "phead");
+          ph.appendChild(el("span", null, "Paste into Claude"));
+          var btn = el("button", "copy", "Copy prompt");
+          btn.type = "button";
+          ph.appendChild(btn);
+          var pre = el("pre", null, fill(it.p));
+          btn.addEventListener("click", function () { copyPrompt(btn, pre, it.p); });
+          pb.appendChild(ph);
+          pb.appendChild(pre);
+          li.appendChild(pb);
+          promptEls.push({ pre: pre, tpl: it.p });
+        }
+        ul.appendChild(li);
+      });
+      grp.appendChild(ul);
+      panel.appendChild(grp);
+    });
+
+    var pager = el("div", "pager");
+    pager.style.setProperty("--i", d.groups.length + 1);
+    var prev = el("button", "pbtn", "Previous day");
+    prev.type = "button";
+    prev.hidden = current === 1;
+    prev.addEventListener("click", function () { go(current - 1); });
+    var next = el("button", "pbtn primary", current === 7 ? "Back to Day 1" : "Next day");
+    next.type = "button";
+    next.addEventListener("click", function () { go(current === 7 ? 1 : current + 1); });
+    pager.appendChild(prev);
+    pager.appendChild(next);
+    panel.appendChild(pager);
+  }
+
+  function select(n, scroll) {
+    current = n;
+    renderPanel();
+    updateProgress();
+    tabs[n - 1].b.scrollIntoView({ block: "nearest", inline: "nearest" });
+    if (scroll) panel.scrollIntoView({ block: "start" });
+  }
+  function go(n) {
+    select(n, true);
+    location.hash = "day-" + n;
+  }
+  function fromHash() {
+    var m = /^#day-([1-7])$/.exec(location.hash);
+    return m ? parseInt(m[1], 10) : 1;
+  }
+  window.addEventListener("hashchange", function () {
+    var n = fromHash();
+    if (n !== current) select(n, false);
+  });
+
+  ["niche", "audience", "proof"].forEach(function (k) {
+    var inp = document.getElementById("in-" + k);
+    inp.value = state.s[k] || "";
+    inp.addEventListener("input", function () {
+      state.s[k] = inp.value;
+      save();
+      updatePrompts();
+    });
+  });
+
+  var resetBtn = document.getElementById("reset");
+  var resetTimer = null;
+  resetBtn.addEventListener("click", function () {
+    if (resetBtn.dataset.armed === "1") {
+      state.c = {};
+      save();
+      resetBtn.dataset.armed = "0";
+      resetBtn.textContent = "Reset checklist";
+      clearTimeout(resetTimer);
+      renderPanel();
+      updateProgress();
+    } else {
+      resetBtn.dataset.armed = "1";
+      resetBtn.textContent = "Tap again to clear all ticks";
+      resetTimer = setTimeout(function () {
+        resetBtn.dataset.armed = "0";
+        resetBtn.textContent = "Reset checklist";
+      }, 4000);
+    }
+  });
+
+  select(fromHash(), false);
+})();
+</script>
+
+</body></html>
